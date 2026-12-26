@@ -915,6 +915,41 @@
       }
       .manifesto .pull-quote .nowrap { white-space: nowrap; }
       .manifesto .pull-en { margin-top: 1.1rem; }
+
+      /* Walter Lewin quote band */
+      .lewin-band { padding-block: clamp(3rem, 6vw, 4.4rem); }
+      .lewin-card {
+        max-width: 52rem; margin-inline: auto; text-align: center;
+        background: var(--surface); border: 1px solid var(--line);
+        border-top: 6px solid var(--gold);
+        border-radius: 24px; padding: clamp(2rem, 5vw, 3.2rem);
+        box-shadow: var(--shadow);
+      }
+      .lewin-eyebrow {
+        display: inline-block; font-weight: 900; line-height: 1.8;
+        color: var(--teal-dark); background: var(--surface-soft);
+        border-radius: 999px; padding: 0.2rem 1.1rem; margin-bottom: 1.4rem;
+      }
+      .lewin-quote {
+        font-family: var(--serif); font-style: italic; font-weight: 700;
+        font-size: clamp(1.6rem, 4.2vw, 2.4rem); line-height: 1.55;
+        color: var(--navy); margin: 0 auto 0.6rem; max-width: 42rem;
+        direction: ltr; text-wrap: balance;
+      }
+      @media (prefers-color-scheme: dark) { .lewin-quote { color: #fff; } }
+      .lewin-quote .hl { color: var(--teal-dark); }
+      .lewin-by {
+        font-family: var(--serif); font-weight: 800; letter-spacing: 0.04em;
+        color: var(--gold); margin: 0 0 1.6rem; direction: ltr; line-height: 1.7;
+      }
+      .lewin-rule { width: 72px; height: 5px; border-radius: 3px; background: var(--gold); margin: 0 auto 1.6rem; }
+      .lewin-ar { margin: 0 auto; max-width: 44rem; color: var(--ink-soft); font-size: 1.13rem; }
+      .lewin-ar strong { color: var(--ink); }
+      .lewin-ar .gold-hl {
+        color: var(--ink); font-weight: 900;
+        background: linear-gradient(transparent 72%, var(--gold-soft) 72%);
+        padding-inline: 0.08em;
+      }
       @media (max-width: 699px) {
         .manifesto-code .err { display: none; }
         .ribbon-item { font-size: 1rem; }
@@ -1205,6 +1240,19 @@
             <span class="pq-line pq-gold">عشان كده الكتاب ده هيمشي معاك خطوة خطوة، لحد ما تكتب وانت واثق.</span>
           </p>
           <p class="pull-en" lang="en">You tried <code>import confidence</code> and Python said no. So we call <code>practice()</code> instead, one small line at a time, until confidence shows up on its own.</p>
+        </div>
+      </div>
+
+      <!-- Walter Lewin -->
+      <div class="lewin-band">
+        <div class="wrap">
+          <figure class="lewin-card" style="margin-block:0">
+            <span class="lewin-eyebrow">من أول صفحة في الكتاب</span>
+            <blockquote class="lewin-quote" lang="en">&ldquo;Teachers who make physics boring are criminals.&rdquo;</blockquote>
+            <figcaption class="lewin-by" lang="en">&mdash; Walter Lewin</figcaption>
+            <div class="lewin-rule" aria-hidden="true"></div>
+            <p class="lewin-ar">والتر لوين قالها عن الفيزياء، وأنا مؤمن بيها في تعليم البرمجة كمان: التعلّم ممكن يكون صعب، بس عمره ما لازم يكون ممل. عشان كده هنا هتشوف <span class="gold-hl">كتابًا بيعلّمك بطريقة مختلفة وجميلة</span>: رفيقك في رحلة تعلّمك الذاتية، يفهمك <strong>«ليه» قبل «إزاي»</strong>، ويمشي معاك خطوة خطوة بصبر ووضوح، لحد ما الفكرة الصعبة تبقى قريبة وممتعة… وتكتب وانت واثق.</p>
+          </figure>
         </div>
       </div>
 
