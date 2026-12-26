@@ -23,9 +23,7 @@ You tried `import confidence` and Python said no. So we call `practice()` instea
 
 ## اطلب نسختك
 
-السعر **300 جنيه شامل التوصيل** في بلقاس والمنصورة وكفر الشيخ، وأنا هوصّلها لك بنفسي.
-
-> عرض خاص: أول 3 مشترين بسعر **250 جنيه شامل التوصيل**.
+السعر **250 جنيه شامل التوصيل** في بلقاس والمنصورة وكفر الشيخ، وأنا هوصّلها لك بنفسي.
 
 📝 **نموذج الطلب:** https://docs.google.com/forms/d/e/1FAIpQLSehN7Pbuev6fEeMLjOKxzK_z52ROPzftkWXmms2_7EajZgC8w/viewform
 
